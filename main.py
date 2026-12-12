@@ -18,4 +18,12 @@ while i < 2:
     i += 1
     szam += 3
 print("\n")
-
+#4
+i: int= 1
+#def len(i):
+    #print(1)
+while i < 901:
+    #if len(i) == 12:
+        #print("\n")
+    print(100+i, end=" ")
+    i += 2
