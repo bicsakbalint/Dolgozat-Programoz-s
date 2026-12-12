@@ -10,4 +10,12 @@ while i < 10:
     print(10+i,end=" ")
     i += 2
 print("\n")
+#3
+szam: int = 3
+i: int = -2
+while i < 2:
+    print([i],"=", szam)
+    i += 1
+    szam += 3
+print("\n")
 
